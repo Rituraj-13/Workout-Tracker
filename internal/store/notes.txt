@@ -1,0 +1,14 @@
+This directory contains the files that actually communicates with the database and test cases
+
+1 - database.go -> This file helps to connect with the running database
+2 - *_store.go -> Helps to perform operations on the database as per request from the API Layer
+3 - Note - In the store files, we don't log any errors or send errors back to the client (http.error), rather we simply return the err and the logging/send to the client is done by the API Layer using the returned err from the store/db layer
+
+
+## Testing in Go
+-> The Test case file must end with _test.go
+-> The Test functions must start with the Test (Ex - TestCreateWorkout)
+-> To run the test case - cd into the folder where the test cases are present and then run - go test . or go test ./... (for all sub-directories)
+
+If test cases passed it will give output like - 
+ok      github.com/Rituraj-13/workout-tracker/internal/store    1.166s

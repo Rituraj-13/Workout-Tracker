@@ -1,0 +1,3 @@
+This is the API layer that communicates with the database layer (located in the store folder) to fetch and update data
+Architect :-
+    Client => API Layer => Database Layer 
